@@ -1,30 +1,84 @@
-👋 Hi, I'm Tharun Obbu
+# Hi there, I'm Tharun Obbu 👋
 
-🎓 Computer Science (Data Science) Student
+## 👨‍💻 About Me
 
-💻 Aspiring Software Engineer
+🎓 Computer Science (Data Science) Student at Hyderabad Institute of Technology and Management (HITAM)
 
-🤖 Interested in AI, Machine Learning and Data Analytics
+💻 Aspiring Software Engineer with a strong interest in building practical software solutions.
 
-🌱 Currently Learning
+🤖 Passionate about Artificial Intelligence, Machine Learning, and Data Analytics.
 
-• Java
-• Python
-• DSA
-• React
-• SQL
-• Power BI
+🌱 I believe in learning by building real-world projects and continuously improving my problem-solving skills.
 
-🚀 Current Project
+---
 
-EduFlexAI
+## 🚀 Current Focus
 
-📫 Connect
+- Building real-world software projects
+- Strengthening Data Structures & Algorithms
+- Learning Machine Learning concepts
+- Exploring Data Analytics with SQL, Excel & Power BI
+- Preparing for Software Engineering opportunities
 
-LinkedIn : https://www.linkedin.com/in/tharunobbu/
-GitHub   : https://github.com/TharunObbu
-Email    : tharunobbu18@gmail.com
+---
 
-⚡ Fun Fact
+## 🛠️ Tech Stack
 
-I enjoy turning ideas into real-world software projects.
+### Languages
+- Java
+- Python
+- SQL
+- HTML
+- CSS
+- JavaScript
+
+### Tools & Technologies
+- Git
+- GitHub
+- VS Code
+- Streamlit
+- MySQL
+
+---
+
+## 📌 Featured Projects
+
+### 🌍 Language Translation Tool
+A Python + Streamlit application that translates text into multiple languages with Text-to-Speech support.
+
+### 🤖 AI FAQ Chatbot
+A chatbot built using Python and Machine Learning concepts (TF-IDF & Cosine Similarity) to answer frequently asked questions.
+
+### 🎯 EduFlexAI *(Currently Building)*
+An AI-powered personalized learning platform that adapts learning paths based on individual student performance.
+
+---
+
+## 📚 Currently Learning
+
+- Data Structures & Algorithms
+- Software Engineering
+- React
+- Machine Learning
+- Power BI
+- System Design Fundamentals
+
+---
+
+## 🎯 Career Goal
+
+To become a Software Engineer who builds scalable, impactful applications while continuously learning emerging technologies.
+
+---
+
+## 🤝 Let's Connect
+
+💼 LinkedIn  
+https://www.linkedin.com/in/tharunobbu/
+
+📧 Email  
+tharunobbu18@gmail.com
+
+---
+
+> *"Learning today. Building tomorrow."* 🚀
