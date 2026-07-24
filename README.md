@@ -1,14 +1,10 @@
-# Hi there, I'm Tharun Obbu 👋
+# Hi, I'm Tharun Obbu 👋
 
-## 👨‍💻 About Me
+### Computer Science (Data Science) Student | Building Real-World Software Projects
 
-🎓 Computer Science (Data Science) Student at Hyderabad Institute of Technology and Management (HITAM)
+I am a Computer Science (Data Science) undergraduate at **Hyderabad Institute of Technology and Management (HITAM)** with a strong interest in **Software Engineering**, **Artificial Intelligence**, **Machine Learning**, and **Data Analytics**.
 
-💻 Aspiring Software Engineer with a strong interest in building practical software solutions.
-
-🤖 Passionate about Artificial Intelligence, Machine Learning, and Data Analytics.
-
-🌱 I believe in learning by building real-world projects and continuously improving my problem-solving skills.
+I enjoy learning by building practical projects that strengthen my programming, problem-solving, and software development skills. My goal is to grow into a software engineer who creates reliable and impactful software solutions.
 
 ---
 
@@ -16,41 +12,50 @@
 
 - Building real-world software projects
 - Strengthening Data Structures & Algorithms
-- Learning Machine Learning concepts
-- Exploring Data Analytics with SQL, Excel & Power BI
-- Preparing for Software Engineering opportunities
+- Learning Software Engineering principles
+- Exploring Machine Learning
+- Developing Data Analytics skills with SQL, Excel & Power BI
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
 ### Languages
-- Java
-- Python
-- SQL
-- HTML
-- CSS
-- JavaScript
 
-### Tools & Technologies
-- Git
-- GitHub
-- VS Code
-- Streamlit
-- MySQL
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Frameworks & Tools
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
-## 📌 Featured Projects
+## 📂 Featured Projects
 
 ### 🌍 Language Translation Tool
-A Python + Streamlit application that translates text into multiple languages with Text-to-Speech support.
+
+A Python application built using **Streamlit**, **deep-translator**, and **gTTS** that translates text into multiple languages and supports text-to-speech for an improved user experience.
+
+---
 
 ### 🤖 AI FAQ Chatbot
-A chatbot built using Python and Machine Learning concepts (TF-IDF & Cosine Similarity) to answer frequently asked questions.
 
-### 🎯 EduFlexAI *(Currently Building)*
-An AI-powered personalized learning platform that adapts learning paths based on individual student performance.
+An interactive FAQ chatbot developed using **Python**, **Streamlit**, and **Scikit-learn**, utilizing **TF-IDF Vectorization** and **Cosine Similarity** to provide intelligent responses to user queries.
+
+---
+
+### 🎓 EduFlexAI *(Currently Building)*
+
+An AI-powered personalized learning platform designed to generate adaptive learning paths, analyze student performance, and enhance learning through intelligent recommendations.
 
 ---
 
@@ -65,20 +70,34 @@ An AI-powered personalized learning platform that adapts learning paths based on
 
 ---
 
+## 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=TharunObbu&show_icons=true&theme=transparent&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TharunObbu&layout=compact&theme=transparent&hide_border=true"/>
+
+</p>
+
+---
+
 ## 🎯 Career Goal
 
-To become a Software Engineer who builds scalable, impactful applications while continuously learning emerging technologies.
+To build reliable software that solves real-world problems while continuously learning, improving, and growing as a software engineer.
 
 ---
 
 ## 🤝 Let's Connect
 
-💼 LinkedIn  
+💼 **LinkedIn**
+
 https://www.linkedin.com/in/tharunobbu/
 
-📧 Email  
+📧 **Email**
+
 tharunobbu18@gmail.com
 
 ---
 
-> *"Learning today. Building tomorrow."* 🚀
+> **"Learning today. Building tomorrow." 🚀**
