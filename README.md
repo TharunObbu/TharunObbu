@@ -21,9 +21,9 @@ EduFlexAI
 
 📫 Connect
 
-LinkedIn
-GitHub
-Email
+LinkedIn : https://www.linkedin.com/in/tharunobbu/
+GitHub   : https://github.com/TharunObbu
+Email    : tharunobbu18@gmail.com
 
 ⚡ Fun Fact
 
