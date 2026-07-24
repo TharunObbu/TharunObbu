@@ -70,18 +70,6 @@ An AI-powered personalized learning platform designed to generate adaptive learn
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TharunObbu&show_icons=true&theme=transparent&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TharunObbu&layout=compact&theme=transparent&hide_border=true"/>
-
-</p>
-
----
-
 ## 🎯 Career Goal
 
 To build reliable software that solves real-world problems while continuously learning, improving, and growing as a software engineer.
